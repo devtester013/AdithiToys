@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details - Handcrafted Catalogue</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="product-detail.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <h1><a href="index.html" style="color: inherit; text-decoration: none;">Handcrafted Catalogue</a></h1>
+        <p>Customized products, heritage toys, and curated return gifts.</p>
+      </div>
+    </header>
+
+    <main class="product-detail-container">
+      <div id="loading" class="loading">Loading product...</div>
+      <div id="error" class="error" style="display: none;"></div>
+      
+      <div id="product-content" style="display: none;">
+        <div class="product-detail-grid">
+          <!-- Image Gallery -->
+          <div class="product-images">
+            <div class="main-image-container">
+              <img id="main-image" src="" alt="" class="main-image" />
+              <button id="zoom-btn" class="zoom-btn" title="Zoom">🔍</button>
+            </div>
+            <div id="thumbnail-gallery" class="thumbnail-gallery"></div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="product-info">
+            <h1 id="product-name"></h1>
+            <p class="product-category" id="product-category"></p>
+            <p class="product-description" id="product-description"></p>
+            <div class="product-price">
+              <span id="product-price"></span>
+            </div>
+            <button id="add-to-cart-btn" class="btn-primary large">Add to Cart</button>
+            <button id="buy-now-btn" class="btn-secondary large">Buy Now on WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Zoom Modal -->
+    <div id="zoom-modal" class="zoom-modal" style="display: none;">
+      <div class="zoom-modal-content">
+        <button class="zoom-close" id="zoom-close">&times;</button>
+        <button class="zoom-nav zoom-prev" id="zoom-prev">‹</button>
+        <img id="zoom-image" src="" alt="" class="zoom-image" />
+        <button class="zoom-nav zoom-next" id="zoom-next">›</button>
+      </div>
+    </div>
+
+    <script src="product-detail.js"></script>
+  </body>
+</html>
+

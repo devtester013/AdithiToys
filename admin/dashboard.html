@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - Handcrafted Catalogue</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <div class="header-content">
+        <h1>Admin Dashboard</h1>
+        <div class="header-actions">
+          <span class="username" id="username-display"></span>
+          <button id="logout-btn" class="btn-secondary">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-main">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="categories">Categories</button>
+        <button class="tab-btn" data-tab="products">Products</button>
+      </div>
+
+      <!-- Categories Tab -->
+      <div id="categories-tab" class="tab-content active">
+        <section class="section">
+          <h2>Add Category</h2>
+          <form id="category-form" class="form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="category-id">Category ID</label>
+                <input
+                  type="text"
+                  id="category-id"
+                  name="id"
+                  required
+                  pattern="[a-z0-9_]+"
+                  placeholder="e.g., home_decor"
+                />
+              </div>
+              <div class="form-group">
+                <label for="category-label">Category Label</label>
+                <input
+                  type="text"
+                  id="category-label"
+                  name="label"
+                  required
+                  placeholder="e.g., Home Decor"
+                />
+              </div>
+            </div>
+            <button type="submit" class="btn-primary">Add Category</button>
+          </form>
+        </section>
+
+        <section class="section">
+          <h2>Categories List</h2>
+          <div id="categories-table-container" class="table-container">
+            <table id="categories-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Label</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="categories-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <!-- Products Tab -->
+      <div id="products-tab" class="tab-content">
+        <section class="section">
+          <h2>Add Product</h2>
+          <form id="product-form" class="form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product-id">Product ID</label>
+                <input
+                  type="text"
+                  id="product-id"
+                  name="id"
+                  required
+                  pattern="[a-z0-9_-]+"
+                  placeholder="e.g., product-name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="product-name">Product Name</label>
+                <input
+                  type="text"
+                  id="product-name"
+                  name="name"
+                  required
+                  placeholder="Product name"
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product-category">Category</label>
+                <select id="product-category" name="category" required>
+                  <option value="">Select category</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="product-price">Price (₹)</label>
+                <input
+                  type="number"
+                  id="product-price"
+                  name="price"
+                  required
+                  min="0"
+                  step="0.01"
+                  placeholder="0.00"
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="product-description">Description</label>
+              <textarea
+                id="product-description"
+                name="description"
+                required
+                rows="3"
+                placeholder="Product description"
+              ></textarea>
+            </div>
+            <div class="form-group">
+              <label>Product Images (Up to 9 images)</label>
+              <div class="upload-area" id="upload-area">
+                <div class="upload-dropzone" id="dropzone">
+                  <p class="dropzone-text">Drag and drop images here or click to select</p>
+                  <p class="dropzone-hint">Maximum 9 images (JPG, PNG, GIF, WebP)</p>
+                  <input
+                    type="file"
+                    id="image-input"
+                    accept="image/*"
+                    multiple
+                    style="display: none"
+                  />
+                </div>
+                <div id="uploaded-images" class="uploaded-images"></div>
+              </div>
+              <div class="form-group" style="margin-top: 1rem;">
+                <label for="product-image-url">Or enter image URL (optional)</label>
+                <input
+                  type="url"
+                  id="product-image-url"
+                  name="image-url"
+                  placeholder="https://example.com/image.jpg"
+                />
+              </div>
+            </div>
+            <button type="submit" class="btn-primary">Add Product</button>
+          </form>
+        </section>
+
+        <section class="section">
+          <h2>Products List</h2>
+          <div id="products-table-container" class="table-container">
+            <table id="products-table">
+              <thead>
+                <tr>
+                  <th>Image</th>
+                  <th>Name</th>
+                  <th>Category</th>
+                  <th>Price</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="products-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>
+

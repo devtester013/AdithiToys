@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Handcrafted Catalogue</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <h1>Handcrafted Catalogue</h1>
+        <p>Customized products, heritage toys, and curated return gifts.</p>
+      </div>
+      <nav class="category-nav" aria-label="Product categories" id="category-nav"></nav>
+    </header>
+
+    <main class="layout">
+      <section class="products" aria-label="Product grid">
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+
+      <aside class="cart-panel" aria-label="Shopping cart">
+        <header class="cart-panel__header">
+          <h2>Cart</h2>
+          <button id="clear-cart" class="ghost">Clear cart</button>
+        </header>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="subtotal">₹0.00</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span id="total">₹0.00</span>
+          </div>
+          <div class="cart-actions">
+            <button id="buy-now" class="primary">
+              Buy now on WhatsApp
+            </button>
+            <button id="print-bill" class="secondary">Print bill</button>
+          </div>
+          <p class="cart-note">
+            Buy now opens WhatsApp chat with your order summary.
+          </p>
+        </div>
+      </aside>
+    </main>
+
+    <section class="reports" aria-label="Monthly sales report">
+      <header>
+        <h2>Monthly Sales Report</h2>
+        <button id="export-report" class="ghost">Print report</button>
+      </header>
+      <div id="report-table" class="report-table"></div>
+    </section>
+
+    <div id="bill-print" class="print-area">
+      <div class="print-card">
+        <h1>Catalogue Invoice</h1>
+        <p id="invoice-date">Date: --</p>
+        <table id="invoice-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Qty</th>
+              <th>Price</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <div class="invoice-summary">
+          <p>Subtotal: <span id="invoice-subtotal">₹0.00</span></p>
+          <p class="invoice-total">Grand Total: <span id="invoice-total">₹0.00</span></p>
+        </div>
+      </div>
+    </div>
+
+    <template id="product-card-template">
+      <article class="product-card">
+        <img src="" alt="" class="product-card__image" />
+        <div class="product-card__body">
+          <h3 class="product-card__title"></h3>
+          <p class="product-card__desc"></p>
+          <div class="product-card__footer">
+            <span class="product-card__price"></span>
+            <button class="primary tiny">Add to cart</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="scripts.js" defer></script>
+  </body>
+</html>
+

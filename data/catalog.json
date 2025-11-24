@@ -1,0 +1,142 @@
+{
+  "categories": [
+    {
+      "id": "home_decor",
+      "label": "Home Decor"
+    },
+    {
+      "id": "toys",
+      "label": "Toys"
+    },
+    {
+      "id": "customized",
+      "label": "Customized"
+    },
+    {
+      "id": "return_gifts",
+      "label": "Return Gifts"
+    }
+  ],
+  "products": [
+    {
+      "id": "diya-classic",
+      "name": "Classic Brass Diya Stand",
+      "category": "home_decor",
+      "description": "Handcrafted diya stand for festive decor.",
+      "price": 799,
+      "image": "https://images.unsplash.com/photo-1504190570605-bc2c1df34a68?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "diya-three-step",
+      "name": "Three-Step Diya Stand",
+      "category": "home_decor",
+      "description": "Layered diya stand with intricate patterns.",
+      "price": 1199,
+      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "wall-diya",
+      "name": "Wall Hanging Diya Stand",
+      "category": "home_decor",
+      "description": "Elegant wall frame with diya placements.",
+      "price": 1499,
+      "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "wood-toy-cart",
+      "name": "Wooden Bullock Cart",
+      "category": "toys",
+      "description": "Traditional pull-along cart toy.",
+      "price": 699,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "clay-doll",
+      "name": "Hand-painted Clay Doll",
+      "category": "toys",
+      "description": "Vibrant collectible clay figurine.",
+      "price": 549,
+      "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "custom-nameplate",
+      "name": "Customized Nameplate",
+      "category": "customized",
+      "description": "Personalized wooden nameplate with laser cut text.",
+      "price": 1299,
+      "image": "https://images.unsplash.com/photo-1469478715127-7f6a5d0aae42?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "photo-box",
+      "name": "Keepsake Photo Box",
+      "category": "customized",
+      "description": "Store memories in a bespoke photo box.",
+      "price": 999,
+      "image": "https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "pichwai-tray",
+      "name": "Pichwai Art Tray",
+      "category": "return_gifts",
+      "description": "Serving tray inspired by Pichwai art.",
+      "price": 899,
+      "image": "https://images.unsplash.com/photo-1504753793650-d4a2b783c15e?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "silver-tray",
+      "name": "German Silver Tray",
+      "category": "return_gifts",
+      "description": "Premium silver finish presentation tray.",
+      "price": 1599,
+      "image": "https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "hotbox",
+      "name": "Handcrafted Hotbox",
+      "category": "return_gifts",
+      "description": "Insulated container with ethnic motifs.",
+      "price": 749,
+      "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "keychain",
+      "name": "Customized Keychain",
+      "category": "return_gifts",
+      "description": "Personalized acrylic keychains.",
+      "price": 249,
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "fridge-magnet",
+      "name": "Fridge Magnet Set",
+      "category": "return_gifts",
+      "description": "Themed magnet collection with custom text.",
+      "price": 399,
+      "image": "https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "photo-frame",
+      "name": "Photo Frame Pair",
+      "category": "return_gifts",
+      "description": "Dual-tone wooden photo frames.",
+      "price": 649,
+      "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "AMDS01",
+      "name": "Murugan Diya Stand",
+      "category": "home_decor",
+      "description": "Murugan Diya Stand",
+      "price": 250,
+      "image": "/uploads/images/product-1764011436017-475280638.jpg",
+      "images": [
+        "/uploads/images/product-1764011436017-475280638.jpg",
+        "/uploads/images/product-1764011436034-454606291.jpg",
+        "/uploads/images/product-1764011436077-620680520.jpg",
+        "/uploads/images/product-1764011436120-239557486.jpg",
+        "/uploads/images/product-1764011436159-489995464.jpg",
+        "/uploads/images/product-1764011436205-848281455.jpg"
+      ]
+    }
+  ]
+}
